@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.phone {
+    width: 100%;
+    max-width: 360px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* GIF */
+.pulse-gif {
+    width: 110px;
+    margin-bottom: 20px;
+    animation: pulse 1.6s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* ОБЩИЕ КНОПКИ */
+button {
+    flex: 1;
+    height: 60px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+/* ДА */
+#yes {
+    background: linear-gradient(90deg, #00ff88, #00cfff);
+    z-index: 2;
+    transform-origin: center;
+}
+
+/* НЕТ */
+#no {
+    background: linear-gradient(90deg, #ff0057, #ff7a00);
+    z-index: 1;
+}
